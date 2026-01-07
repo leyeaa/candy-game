@@ -39,10 +39,10 @@ export class TitleScene extends Phaser.Scene {
         });
 
         this.cameras.main.fadeIn(500);
-        this.sound.play('bg',{
-            volume: 0.1,
-            loop: true,
-        })
+        // this.sound.play('bg',{
+        //     volume: 0.1,
+        //     loop: true,
+        // });
     }
 
 }
